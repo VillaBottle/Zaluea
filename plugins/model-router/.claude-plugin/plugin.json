@@ -1,0 +1,1 @@
+{ "name": "model-router", "version": "0.1.0", "description": "Send simple prompts to a cheaper model, everything else to the session's model", "types": "./types/index.d.ts" }

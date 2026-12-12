@@ -1,0 +1,1 @@
+{ "name": "agent-dashboard", "version": "0.1.0", "description": "A pane showing what the main loop and each subagent is doing", "types": "./types/index.d.ts" }

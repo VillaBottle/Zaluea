@@ -1,0 +1,9 @@
+{
+  "name": "zaluea",
+  "owner": { "name": "villabottle" },
+  "plugins": [
+    { "name": "session-handoff", "source": "./plugins/session-handoff", "description": "Pass plans and updates between sessions of the same project" },
+    { "name": "agent-dashboard", "source": "./plugins/agent-dashboard", "description": "A pane showing what the main loop and each subagent is doing" },
+    { "name": "model-router", "source": "./plugins/model-router", "description": "Send simple prompts to a cheaper model, everything else to the session's model" }
+  ]
+}
